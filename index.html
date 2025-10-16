@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <script>
+        // Create an array
+        let number = ["One", "Two", "Three"];
+        console.log("Original array:", number);
+
+        // push() - Add an element at the end
+        number.push("Four");
+        console.log("After push:", number);
+
+        // pop() - Remove an element from the end
+        number.pop();
+        console.log("After pop:", number);
+
+        // shift() - Remove an element from the beginning
+        number.shift();
+        console.log("After shift:", number);
+
+        // unshift() - Add an element at the beginning
+        number.unshift("Zero");
+        console.log("After unshift:", number);
+
+        console.log("All elements of 'number' array:");
+        for (let i = 0; i < number.length; i++) {
+            console.log(number[i]);
+        }
+
+        // Another example array for of loop
+        const emp_name = ["Mani", "Lukas", "Zera", "Kumar"];
+        console.log("Employee Names:");
+        for (let name of emp_name) {
+            console.log(name);
+        }
+
+    </script>
+</body>
+</html>
